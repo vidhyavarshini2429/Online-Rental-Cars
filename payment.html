@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Rental cars</title>
+    <link rel="stylesheet" href="CSS/Online Rental Car.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <img src="Images/logo.png" class="logo-img">
+        </div>
+        <div class="links">
+            <a href="index.html" class="a-link">Home</a>
+            <div class="dropdown">
+                <a class="a-link " data-bs-toggle="dropdown" aria-expanded="true">
+                    Cars
+                </a>
+                <ul class="dropdown-menu">
+                    <li class="pickup-li">
+                        <a class="dropdown-item" href="pickup.html">
+                            PickUp
+                        </a>
+                    </li>
+                    <li class="van-li">
+                        <a class="dropdown-item" href="van.html">
+                            Van Cars
+                        </a>
+                    </li>
+                    <li class="saloon-li"><a class="dropdown-item" href="saloon.html">Saloon Cars</a></li>
+                    <li class="off-li"><a class="dropdown-item" href="off roaad.html">Off Road Cars</a></li>
+                    <li class="spot-li"><a class="dropdown-item" href="spot.html">Spots Cars</a></li>
+                </ul>
+            </div>
+            <a href="pricing.html" class="a-link">Pricing</a>
+            <a href="about.html" class="a-link">About</a>
+            <a href="contact.html" class="a-link">Contact</a>
+        </div>
+        <div class="search-cart-login">
+            <div class="search">
+                <svg class="search-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M789.08-140.5 530.87-398.81q-29.45 26.92-69.4 40.9-39.96 13.99-81.35 13.99-101.24 0-171.12-69.89-69.88-69.88-69.88-169.46 0-99.58 69.5-169.54 69.51-69.96 169.68-69.96 100.18 0 170.11 69.92 69.94 69.92 69.94 169.56 0 41.67-14.58 81.33-14.58 39.65-41.31 71.81l258.92 256.96-32.3 32.69ZM379.35-387.77q81.45 0 138.3-56.79 56.85-56.8 56.85-138.87 0-82.07-56.85-138.78Q460.8-778.92 379-778.92q-82.31 0-139.18 56.79-56.86 56.79-56.86 138.87 0 82.07 56.92 138.78 56.92 56.71 139.47 56.71Z"/></svg>
+            </div>
+            <div class="cart">
+                <a href="cart.html">
+                    <svg class="search-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M256.29-108.08q-28.38 0-48.3-19.91-19.91-19.92-19.91-48.27v-449.9q0-28.35 19.91-48.27 19.92-19.91 48.39-19.91h75.74v-10.01q0-61.34 43.31-104.46 43.32-43.11 104.62-43.11 61.3 0 104.69 43.21t43.39 104.36v10.01h75.56q28.4 0 48.32 19.91 19.91 19.92 19.91 48.27v449.9q0 28.35-19.91 48.27-19.92 19.91-48.3 19.91H256.29Zm.06-55.96h447.3q4.62 0 8.47-3.84 3.84-3.85 3.84-8.47v-449.73q0-4.61-3.84-8.46-3.85-3.84-8.47-3.84h-75.57v91.92q0 11.65-8.22 19.86-8.21 8.22-19.86 8.22-11.65 0-19.77-8.22-8.11-8.21-8.11-19.86v-91.92H388.08v91.92q0 11.65-8.22 19.86-8.21 8.22-19.86 8.22-11.65 0-19.77-8.22-8.11-8.21-8.11-19.86v-91.92h-75.77q-4.62 0-8.47 3.84-3.84 3.85-3.84 8.46v449.73q0 4.62 3.84 8.47 3.85 3.84 8.47 3.84Zm131.73-530.3h184.04v-10.01q0-38.42-26.8-65.02-26.8-26.59-65.27-26.59t-65.22 26.67q-26.75 26.66-26.75 64.94v10.01Zm-144.04 530.3v-474.34V-164.04Z"/></svg>
+                </a>
+            </div>
+            <div class="login">
+                <svg class="search-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M480-491.5q-56.44 0-96.2-39.76-39.76-39.76-39.76-96.2 0-56.44 39.76-96.2 39.76-39.76 96.2-39.76 56.44 0 96.2 39.76 39.76 39.76 39.76 96.2 0 56.44-39.76 96.2-39.76 39.76-96.2 39.76ZM187.27-198.19v-84.08q0-28.62 15.3-52.6 15.31-23.99 41.68-37.06 58.61-28.28 117.55-42.67Q420.73-429 480.01-429q59.27 0 118.25 14.39 58.97 14.38 117.54 42.66 26.35 13.08 41.64 37.07 15.29 23.99 15.29 52.61v84.08H187.27Zm55.96-55.96h473.54v-28.07q0-12.39-7.04-22.8-7.04-10.4-19.42-17.13-51.44-25.16-104.08-38.02-52.65-12.87-106.25-12.87-53.96 0-106.43 12.87-52.47 12.86-103.66 38.02-12.58 6.73-19.62 17.17-7.04 10.44-7.04 22.71v28.12ZM480-547.46q33 0 56.5-23.5t23.5-56.5q0-33-23.5-56.5t-56.5-23.5q-33 0-56.5 23.5t-23.5 56.5q0 33 23.5 56.5t56.5 23.5Zm0-80Zm0 373.31Z"/></svg>
+            </div>
+        </div>
+    </div>
+    <div class="filterpage">
+        <div class="link-location">
+            <p class="link-location-p">Booking>Payments</p>
+            <a href="filter.html" class="filter-a">
+                <p class="filter-p">Filter<svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M440-160q-17 0-28.5-11.5T400-200v-240L168-736q-15-20-4.5-42t36.5-22h560q26 0 36.5 22t-4.5 42L560-440v240q0 17-11.5 28.5T520-160h-80Zm40-308 198-252H282l198 252Zm0 0Z"/></svg></p>
+            </a>
+        </div>
+    </div>
+    <div class="paymentpage">
+        <div class="paymentpage-left">
+            <div class="paymentpage-left-change">
+                <div class="contactdetails">
+                    <h2 class="contactdetails-h2">Contact Details</h2>
+                    <p class="contactdetails-p">R.Kavin kalai  91 8885556666</p>
+                </div>
+                <p class="changebtn">Change</p>
+            </div>
+            <div class="paymentpage-left-change1">
+                <div class="contactdetails">
+                    <h2 class="contactdetails-h2">Delivery  Address</h2>
+                    <p class="contactdetails-p">44/1 Bharat Apartment 4C 5th Main Road,<br> Jayanagar, Bangalore 560041. </p>
+                </div>
+                <p class="changebtn">Change</p>
+            </div>
+            <div class="payment-method">
+                <h2 class="contactdetails-h2">Payment Method</h2>
+                <img src="Images/methos.png" class="payment-method-img">
+                <div class="card-details">
+                    <h2 class="card-details-h2">Enter Card Number*</h2>
+                    <p class="card-details-box">Number</p>
+                    <div class="date-cvv">
+                        <div class="date-cvv-details">
+                            <h2 class="card-details-h2">Validity Date*</h2>
+                            <p class="date-cvv-p">Number</p>
+                        </div>
+                        <div class="date-cvv-details">
+                            <h2 class="card-details-h2">CVV*</h2>
+                            <p class="date-cvv-p">Number</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <p class="payment-method-p">Your card details would be sucuredly save for fast payment, CVV Will be not stored<span style="color: red;">*</span></p>
+            <p class="confirm-btn">Conform Your Booking</p>
+        </div>
+        <div class="paymentpage-right">
+            <div class="paymentpage-right1">
+                <div class="bookingapge-left-images">
+                <img src="Images/Frame 427319100.png" class="bookingapge-left-img">
+                <img src="Images/image 27.png" class="bookingapge-left-img">
+                <img src="Images/Frame 427319099.png" class="bookingapge-left-img">
+                </div>
+                <img src="Images/dots.png" class="dot-img">
+                <div class="spec-card">
+            <div class="spec-card1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M160-120q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-254q-35-12-57.5-43T40-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T200-607v87h240v-87q-35-12-57.5-43T360-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T520-607v87h200q17 0 28.5-11.5T760-560v-47q-35-12-57.5-43T680-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T840-607v47q0 50-35 85t-85 35H520v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-87H200v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35Zm0-80q17 0 28.5-11.5T200-240q0-17-11.5-28.5T160-280q-17 0-28.5 11.5T120-240q0 17 11.5 28.5T160-200Zm0-480q17 0 28.5-11.5T200-720q0-17-11.5-28.5T160-760q-17 0-28.5 11.5T120-720q0 17 11.5 28.5T160-680Zm320 480q17 0 28.5-11.5T520-240q0-17-11.5-28.5T480-280q-17 0-28.5 11.5T440-240q0 17 11.5 28.5T480-200Zm0-480q17 0 28.5-11.5T520-720q0-17-11.5-28.5T480-760q-17 0-28.5 11.5T440-720q0 17 11.5 28.5T480-680Zm320 0q17 0 28.5-11.5T840-720q0-17-11.5-28.5T800-760q-17 0-28.5 11.5T760-720q0 17 11.5 28.5T800-680ZM160-240Zm0-480Zm320 480Zm0-480Zm320 0Z"/></svg>
+                <h4 class="spec-card-h4">Gear Box</h4>
+                <p class="spec-card1-p">Manual/Automat</p>
+            </div>
+            <div class="spec-card1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M160-120v-640q0-33 23.5-56.5T240-840h240q33 0 56.5 23.5T560-760v280h40q33 0 56.5 23.5T680-400v180q0 17 11.5 28.5T720-180q17 0 28.5-11.5T760-220v-288q-9 5-19 6.5t-21 1.5q-42 0-71-29t-29-71q0-32 17.5-57.5T684-694l-84-84 42-42 148 144q15 15 22.5 35t7.5 41v380q0 42-29 71t-71 29q-42 0-71-29t-29-71v-200h-60v300H160Zm80-440h240v-200H240v200Zm480 0q17 0 28.5-11.5T760-600q0-17-11.5-28.5T720-640q-17 0-28.5 11.5T680-600q0 17 11.5 28.5T720-560ZM240-200h240v-280H240v280Zm240 0H240h240Z"/></svg>
+                <h4 class="spec-card-h4">Fuel</h4>
+                <p class="spec-card1-p">Petrol</p>
+            </div>
+            <div class="spec-card1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M440-440q17 0 28.5-11.5T480-480q0-17-11.5-28.5T440-520q-17 0-28.5 11.5T400-480q0 17 11.5 28.5T440-440ZM280-120v-80l240-40v-445q0-15-9-27t-23-14l-208-34v-80l220 36q44 8 72 41t28 77v512l-320 54Zm-160 0v-80h80v-560q0-34 23.5-57t56.5-23h400q34 0 57 23t23 57v560h80v80H120Zm160-80h400v-560H280v560Z"/></svg>
+                <h4 class="spec-card-h4">Doors</h4>
+                <p class="spec-card1-p">4</p>
+            </div>
+            <div class="spec-card1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M800-480H160q-33 0-56.5-23.5T80-560v-240q0-33 23.5-56.5T160-880h640q33 0 56.5 23.5T880-800v240q0 33-23.5 56.5T800-480ZM160-200v-80q50 0 85-35t35-85h80q0 83-58.5 141.5T160-200Zm640 0q-83 0-141.5-58.5T600-400h80q0 50 35 85t85 35v80Zm-360 40v-240h80v240h-80Zm360-400H160h640Zm-560 0v-80q0-33 23.5-56.5T320-720h320q33 0 56.5 23.5T720-640v80h-80v-80H320v80h-80Zm-80 0h640v-240H160v240Z"/></svg>
+                <h4 class="spec-card-h4">Air Conditioner</h4>
+                <p class="spec-card1-p">Yes</p>
+            </div>
+            <div class="spec-card1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="m360-640-42-42 47-48H240v-60h125l-47-48 42-42 120 120-120 120ZM200-400 80-520l42-42 48 47v-125h60v125l48-47 42 42-120 120Zm440-320q-33 0-56.5-23.5T560-800q0-33 23.5-56.5T640-880q33 0 56.5 23.5T720-800q0 33-23.5 56.5T640-720ZM229-80l-69-40 138-240q11-19 29.5-29.5T368-400h92l58-201q10-35 37-57t61-22q48 0 78.5 36.5T716-559l-43 215q-5 28-27.5 46T594-280H345L229-80Zm129 0v-40q0-33 23.5-56.5T439-200h204q18 0 37 6.5t39 20.5v-44q0-63 16.5-129.5T785-484l20-42q12-26 8-52.5T790-624q-8-8-12-18t-4-21q0-23 17-40t40-17q20 0 36.5 10.5T893-681q13 26 19.5 53t6.5 54q0 14-2 29.5t-7 32.5l-96 373q-8 26-29 42.5T737-80H358Z"/></svg>
+                <h4 class="spec-card-h4">Seats</h4>
+                <p class="spec-card1-p">7</p>
+            </div>
+            <div class="spec-card1">
+                <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M264-227q19-18 43.5-44.5T355-328q23-30 38-61.5t15-60.5q0-65-40.5-107.5T264-600q-63 0-103.5 42.5T120-450q0 29 15 60.5t38 61.5q23 30 47.5 56.5T264-227ZM80-80v-80h138q-28-26-59-59t-57-71q-26-38-44-78t-18-82q0-98 64-164t160-66q96 0 160 66t64 164q0 42-18 82t-44 78q-26 38-57 71t-59 59h570v80H80Zm524-516Zm-4 356-75-121 45-79 30 49 30-49h170v-360H400v40h-80v-40q0-33 23.5-56.5T400-880h400q33 0 56.5 23.5T880-800v360q0 33-23.5 56.5T800-360H675l-75 120Zm-77-280 81-49 81 49-21-92 72-63-95-8-37-87-37 87-95 8 72 63-21 92ZM264-400q25 0 42.5-17.5T324-460q0-25-17.5-42.5T264-520q-25 0-42.5 17.5T204-460q0 25 17.5 42.5T264-400Zm0-60Z"/></svg>
+                <h4 class="spec-card-h4">Distance</h4>
+                <p class="spec-card1-p">1500</p>
+            </div>
+           </div>
+           
+            </div>
+            <div class="paymentpage-right2">
+                <h2 class="paymentpage-right2-h2">Booking Summary </h2>
+                <div class="payemnt-right2-details">
+                    <p class="payemnt-right2-details-p">Toyota Fortuner 2023</p>
+                    <p class="payemnt-right2-details-p">1,800</p>
+                </div>
+                <div class="payemnt-right2-details">
+                    <p class="payemnt-right2-details-p">Tax & Gst</p>
+                    <p class="payemnt-right2-details-p">400</p>
+                </div>
+            </div>
+            <div class="paymentpage-right3">
+                <div class="payemnt-right2-details">
+                    <p class="payemnt-right2-details-p">Total</p>
+                    <p class="payemnt-right2-details-p">2,200</p>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="footer">
+            <div class="footer-details">
+                <a href="about.html" class="know-a">
+                    <div class="knowmore">
+                        <p class="footer-p1">KNOW</p>
+                        <p class="know-p">About Us</p>
+                        <p class="know-p">About FlexiCar</p>
+                        <p class="know-p">Bulk Order & Booking Events</p>
+                    </div>
+                </a>
+                <a href="contact.html" class="know-a">
+                    <div class="knowmore">
+                        <p class="footer-p1">TERMS & CONDITIONS</p>
+                        <p class="know-p">FAQ’s</p>
+                        <p class="know-p">Privacy Policy</p>
+                        <p class="know-p">Delivery & Return Policies</p>
+                    </div>
+                </a>
+                <div class="knowmore">
+                    <p class="footer-p1">CONTACT US</p>
+                    <p class="know-p">For Sale: FlexiCar@co.in</p>
+                    <p class="know-p">Call: +91 1234567890</p>
+                    <p class="know-p">For Complaints: 1800 2421 2421</p>
+                    <p class="know-p">Chat Time: Our Team is Available<br>
+                        From Monday to Saturday from<br>
+                        9.00AM to 8.00PM</p>
+                    <p class="know-p">For Complaints: Flexicc.com</p>
+                </div>
+                <div class="knowmore">
+                    <p class="footer-p1">DOWNLOADE APP</p>
+                    <p class="know-p">
+                        <img src="Images/app.png" class="app-img">
+                    </p>
+                    <p class="know-p">
+                        <img src="Images/play.png" class="app-img">
+                    </p>
+                </div>
+                <div class="follow">
+                    <p class="footer-p1">FOLLOW US</p>
+                    <div class="follow-imgs">
+                        <img src="Images/insta.png" class="follow-img">
+                        <img src="Images/fb.png" class="follow-img">
+                        <img src="Images/x.png" class="follow-img">
+                    </div>
+                </div>
+            </div>
+           <p class="copy-rights">
+            Copyright © 2025 All Rights Reserved.
+           </p>
+        </div>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script> 
+    </body>
+</html>

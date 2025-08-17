@@ -1,0 +1,673 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Online Rental cars</title>
+    <link rel="stylesheet" href="CSS/Online Rental Car.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-LN+7fdVzj6u52u30Kp6M/trliBMCMKTyK833zpbD+pXdCLuTusPj697FH4R/5mcr" crossorigin="anonymous">
+</head>
+<body>
+    <div class="navbar">
+        <div class="logo">
+            <img src="Images/logo.png" class="logo-img">
+        </div>
+        <div class="links">
+            <a href="index.html" class="a-link">Home</a>
+            <div class="dropdown">
+                <a class="a-link " data-bs-toggle="dropdown" aria-expanded="true">
+                    Cars
+                </a>
+                <ul class="dropdown-menu">
+                    <li class="pickup-li">
+                        <a class="dropdown-item" href="pickup.html">
+                            PickUp
+                        </a>
+                    </li>
+                    <li class="van-li">
+                        <a class="dropdown-item" href="van.html">
+                            Van Cars
+                        </a>
+                    </li>
+                    <li class="saloon-li"><a class="dropdown-item" href="saloon.html">Saloon Cars</a></li>
+                    <li class="off-li"><a class="dropdown-item" href="off roaad.html">Off Road Cars</a></li>
+                    <li class="spot-li"><a class="dropdown-item" href="spot.html">Spots Cars</a></li>
+                </ul>
+            </div>
+            <a href="pricing.html" class="a-link">Pricing</a>
+            <a href="about.html" class="a-link">About</a>
+            <a href="contact.html" class="a-link">Contact</a>
+        </div>
+        <div class="search-cart-login">
+            <div class="search">
+                <svg class="search-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M789.08-140.5 530.87-398.81q-29.45 26.92-69.4 40.9-39.96 13.99-81.35 13.99-101.24 0-171.12-69.89-69.88-69.88-69.88-169.46 0-99.58 69.5-169.54 69.51-69.96 169.68-69.96 100.18 0 170.11 69.92 69.94 69.92 69.94 169.56 0 41.67-14.58 81.33-14.58 39.65-41.31 71.81l258.92 256.96-32.3 32.69ZM379.35-387.77q81.45 0 138.3-56.79 56.85-56.8 56.85-138.87 0-82.07-56.85-138.78Q460.8-778.92 379-778.92q-82.31 0-139.18 56.79-56.86 56.79-56.86 138.87 0 82.07 56.92 138.78 56.92 56.71 139.47 56.71Z"/></svg>
+            </div>
+            <div class="cart">
+                <a href="cart.html">
+                    <svg class="search-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M256.29-108.08q-28.38 0-48.3-19.91-19.91-19.92-19.91-48.27v-449.9q0-28.35 19.91-48.27 19.92-19.91 48.39-19.91h75.74v-10.01q0-61.34 43.31-104.46 43.32-43.11 104.62-43.11 61.3 0 104.69 43.21t43.39 104.36v10.01h75.56q28.4 0 48.32 19.91 19.91 19.92 19.91 48.27v449.9q0 28.35-19.91 48.27-19.92 19.91-48.3 19.91H256.29Zm.06-55.96h447.3q4.62 0 8.47-3.84 3.84-3.85 3.84-8.47v-449.73q0-4.61-3.84-8.46-3.85-3.84-8.47-3.84h-75.57v91.92q0 11.65-8.22 19.86-8.21 8.22-19.86 8.22-11.65 0-19.77-8.22-8.11-8.21-8.11-19.86v-91.92H388.08v91.92q0 11.65-8.22 19.86-8.21 8.22-19.86 8.22-11.65 0-19.77-8.22-8.11-8.21-8.11-19.86v-91.92h-75.77q-4.62 0-8.47 3.84-3.84 3.85-3.84 8.46v449.73q0 4.62 3.84 8.47 3.85 3.84 8.47 3.84Zm131.73-530.3h184.04v-10.01q0-38.42-26.8-65.02-26.8-26.59-65.27-26.59t-65.22 26.67q-26.75 26.66-26.75 64.94v10.01Zm-144.04 530.3v-474.34V-164.04Z"/></svg>
+                </a>
+            </div>
+            <div class="login">
+                <svg class="search-img" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M480-491.5q-56.44 0-96.2-39.76-39.76-39.76-39.76-96.2 0-56.44 39.76-96.2 39.76-39.76 96.2-39.76 56.44 0 96.2 39.76 39.76 39.76 39.76 96.2 0 56.44-39.76 96.2-39.76 39.76-96.2 39.76ZM187.27-198.19v-84.08q0-28.62 15.3-52.6 15.31-23.99 41.68-37.06 58.61-28.28 117.55-42.67Q420.73-429 480.01-429q59.27 0 118.25 14.39 58.97 14.38 117.54 42.66 26.35 13.08 41.64 37.07 15.29 23.99 15.29 52.61v84.08H187.27Zm55.96-55.96h473.54v-28.07q0-12.39-7.04-22.8-7.04-10.4-19.42-17.13-51.44-25.16-104.08-38.02-52.65-12.87-106.25-12.87-53.96 0-106.43 12.87-52.47 12.86-103.66 38.02-12.58 6.73-19.62 17.17-7.04 10.44-7.04 22.71v28.12ZM480-547.46q33 0 56.5-23.5t23.5-56.5q0-33-23.5-56.5t-56.5-23.5q-33 0-56.5 23.5t-23.5 56.5q0 33 23.5 56.5t56.5 23.5Zm0-80Zm0 373.31Z"/></svg>
+            </div>
+        </div>
+    </div>
+    <div id="home-carousel" class="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <h1 class="carousel-h2">MAHINDRA</h1>
+                <img src="Images/image 7 1.png" class="carousel-img">
+                <div class="carousel-img-cards">
+                    <div class="carousel-img-card1">
+                        <div class="carousel-img-card1-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#B5B7B9"><path d="M160-120q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-254q-35-12-57.5-43T40-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T200-607v87h240v-87q-35-12-57.5-43T360-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T520-607v87h200q17 0 28.5-11.5T760-560v-47q-35-12-57.5-43T680-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T840-607v47q0 50-35 85t-85 35H520v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-87H200v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35Zm0-80q17 0 28.5-11.5T200-240q0-17-11.5-28.5T160-280q-17 0-28.5 11.5T120-240q0 17 11.5 28.5T160-200Zm0-480q17 0 28.5-11.5T200-720q0-17-11.5-28.5T160-760q-17 0-28.5 11.5T120-720q0 17 11.5 28.5T160-680Zm320 480q17 0 28.5-11.5T520-240q0-17-11.5-28.5T480-280q-17 0-28.5 11.5T440-240q0 17 11.5 28.5T480-200Zm0-480q17 0 28.5-11.5T520-720q0-17-11.5-28.5T480-760q-17 0-28.5 11.5T440-720q0 17 11.5 28.5T480-680Zm320 0q17 0 28.5-11.5T840-720q0-17-11.5-28.5T800-760q-17 0-28.5 11.5T760-720q0 17 11.5 28.5T800-680ZM160-240Zm0-480Zm320 480Zm0-480Zm320 0Z"/></svg>
+                            <h2 class="carousel-img-card1-header-h2">Transmission<br> <small class="carousel-img-card1-header-h2-small">Gear Box </small>Manual</h2>
+                        </div>
+                        <p class="carousel-img-card1-p">Manual Transmission gives you full control over gear shifts, ideal for performance driving.</p>
+                    </div>
+                    <div class="carousel-img-card1">
+                        <div class="carousel-img-card1-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#B5B7B9"><path d="M160-120v-640q0-33 23.5-56.5T240-840h240q33 0 56.5 23.5T560-760v280h40q33 0 56.5 23.5T680-400v180q0 17 11.5 28.5T720-180q17 0 28.5-11.5T760-220v-288q-9 5-19 6.5t-21 1.5q-42 0-71-29t-29-71q0-32 17.5-57.5T684-694l-84-84 42-42 148 144q15 15 22.5 35t7.5 41v380q0 42-29 71t-71 29q-42 0-71-29t-29-71v-200h-60v300H160Zm80-440h240v-200H240v200Zm480 0q17 0 28.5-11.5T760-600q0-17-11.5-28.5T720-640q-17 0-28.5 11.5T680-600q0 17 11.5 28.5T720-560ZM240-200h240v-280H240v280Zm240 0H240h240Z"/></svg>
+                            <h2 class="carousel-img-card1-header-h2">Energy Mode<br> <small class="carousel-img-card1-header-h2-small">Power </small>Petrol</h2>
+                        </div>
+                        <p class="carousel-img-card1-p">Petrol engines deliver smooth, quiet performance with quick acceleration.</p>
+                    </div>
+                    <div class="carousel-img-card1">
+                        <div class="carousel-img-card1-header">
+                            <h2 class="carousel-img-card1-header-h2">Seating Capacity<br> <small class="carousel-img-card1-header-h2-small">comfort </small>5Adults</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#B5B7B9"><path d="M480-440q-66 0-113-47t-47-113v-140q0-25 17.5-42.5T380-800q15 0 28.5 7t21.5 20q8-13 21.5-20t28.5-7q15 0 28.5 7t21.5 20q8-13 21.5-20t28.5-7q25 0 42.5 17.5T640-740v140q0 66-47 113t-113 47Zm0-80q33 0 56.5-23.5T560-600v-100H400v100q0 33 23.5 56.5T480-520ZM160-120v-112q0-34 17.5-62.5T224-338q62-31 126-46.5T480-400q66 0 130 15.5T736-338q29 15 46.5 43.5T800-232v112H160Zm80-80h480v-32q0-11-5.5-20T700-266q-54-27-109-40.5T480-320q-56 0-111 13.5T260-266q-9 5-14.5 14t-5.5 20v32Zm240 0Zm0-500Z"/></svg>
+                        </div>
+                        <p class="carousel-img-card1-p">Comfortably seats up to 5 passengers, perfect for families or small group.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <h1 class="carousel2-h2">TATA</h1>
+                <img src="Images/image 6 2.png" class="carousel-img">
+                <div class="carousel-img-cards">
+                    <div class="carousel-img-card2">
+                        <div class="carousel-img-card2-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#DADA02"><path d="M160-120q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-254q-35-12-57.5-43T40-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T200-607v87h240v-87q-35-12-57.5-43T360-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T520-607v87h200q17 0 28.5-11.5T760-560v-47q-35-12-57.5-43T680-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T840-607v47q0 50-35 85t-85 35H520v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-87H200v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35Zm0-80q17 0 28.5-11.5T200-240q0-17-11.5-28.5T160-280q-17 0-28.5 11.5T120-240q0 17 11.5 28.5T160-200Zm0-480q17 0 28.5-11.5T200-720q0-17-11.5-28.5T160-760q-17 0-28.5 11.5T120-720q0 17 11.5 28.5T160-680Zm320 480q17 0 28.5-11.5T520-240q0-17-11.5-28.5T480-280q-17 0-28.5 11.5T440-240q0 17 11.5 28.5T480-200Zm0-480q17 0 28.5-11.5T520-720q0-17-11.5-28.5T480-760q-17 0-28.5 11.5T440-720q0 17 11.5 28.5T480-680Zm320 0q17 0 28.5-11.5T840-720q0-17-11.5-28.5T800-760q-17 0-28.5 11.5T760-720q0 17 11.5 28.5T800-680ZM160-240Zm0-480Zm320 480Zm0-480Zm320 0Z"/></svg>
+                            <h2 class="carousel-img-card2-header-h2">Transmission<br> <small class="carousel-img-card1-header-h2-small">Gear Box </small>Manual</h2>
+                        </div>
+                        <p class="carousel-img-card2-p2">Manual Transmission gives you full control over gear shifts, ideal for performance driving.</p>
+                    </div>
+                    <div class="carousel-img-card2">
+                        <div class="carousel-img-card2-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#DADA02"><path d="M160-120v-640q0-33 23.5-56.5T240-840h240q33 0 56.5 23.5T560-760v280h40q33 0 56.5 23.5T680-400v180q0 17 11.5 28.5T720-180q17 0 28.5-11.5T760-220v-288q-9 5-19 6.5t-21 1.5q-42 0-71-29t-29-71q0-32 17.5-57.5T684-694l-84-84 42-42 148 144q15 15 22.5 35t7.5 41v380q0 42-29 71t-71 29q-42 0-71-29t-29-71v-200h-60v300H160Zm80-440h240v-200H240v200Zm480 0q17 0 28.5-11.5T760-600q0-17-11.5-28.5T720-640q-17 0-28.5 11.5T680-600q0 17 11.5 28.5T720-560ZM240-200h240v-280H240v280Zm240 0H240h240Z"/></svg>
+                            <h2 class="carousel-img-card2-header-h2">Energy Mode<br> <small class="carousel-img-card1-header-h2-small">Power </small>Petrol</h2>
+                        </div>
+                        <p class="carousel-img-card2-p2">Petrol engines deliver smooth, quiet performance with quick acceleration.</p>
+                    </div>
+                    <div class="carousel-img-card2">
+                        <div class="carousel-img-card2-header">
+                            <h2 class="carousel-img-card2-header-h2">Seating Capacity<br> <small class="carousel-img-card1-header-h2-small">comfort </small>5Adults</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#DADA02"><path d="M480-440q-66 0-113-47t-47-113v-140q0-25 17.5-42.5T380-800q15 0 28.5 7t21.5 20q8-13 21.5-20t28.5-7q15 0 28.5 7t21.5 20q8-13 21.5-20t28.5-7q25 0 42.5 17.5T640-740v140q0 66-47 113t-113 47Zm0-80q33 0 56.5-23.5T560-600v-100H400v100q0 33 23.5 56.5T480-520ZM160-120v-112q0-34 17.5-62.5T224-338q62-31 126-46.5T480-400q66 0 130 15.5T736-338q29 15 46.5 43.5T800-232v112H160Zm80-80h480v-32q0-11-5.5-20T700-266q-54-27-109-40.5T480-320q-56 0-111 13.5T260-266q-9 5-14.5 14t-5.5 20v32Zm240 0Zm0-500Z"/></svg>
+                        </div>
+                        <p class="carousel-img-card2-p2">Comfortably seats up to 5 passengers, perfect for families or small group.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <h1 class="carousel3-h2">MG</h1>
+                <img src="Images/b6vno0b_1636739 1 1.png" class="carousel-img">
+                <div class="carousel-img-cards">
+                    <div class="carousel-img-card3">
+                        <div class="carousel-img-card3-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#3A1C00"><path d="M160-120q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-254q-35-12-57.5-43T40-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T200-607v87h240v-87q-35-12-57.5-43T360-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T520-607v87h200q17 0 28.5-11.5T760-560v-47q-35-12-57.5-43T680-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T840-607v47q0 50-35 85t-85 35H520v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-87H200v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35Zm0-80q17 0 28.5-11.5T200-240q0-17-11.5-28.5T160-280q-17 0-28.5 11.5T120-240q0 17 11.5 28.5T160-200Zm0-480q17 0 28.5-11.5T200-720q0-17-11.5-28.5T160-760q-17 0-28.5 11.5T120-720q0 17 11.5 28.5T160-680Zm320 480q17 0 28.5-11.5T520-240q0-17-11.5-28.5T480-280q-17 0-28.5 11.5T440-240q0 17 11.5 28.5T480-200Zm0-480q17 0 28.5-11.5T520-720q0-17-11.5-28.5T480-760q-17 0-28.5 11.5T440-720q0 17 11.5 28.5T480-680Zm320 0q17 0 28.5-11.5T840-720q0-17-11.5-28.5T800-760q-17 0-28.5 11.5T760-720q0 17 11.5 28.5T800-680ZM160-240Zm0-480Zm320 480Zm0-480Zm320 0Z"/></svg>
+                            <h2 class="carousel-img-card3-header-h3">Transmission<br> <small class="carousel-img-card1-header-h2-small">Gear Box </small>Manual</h2>
+                        </div>
+                        <p class="carousel-img-card3-p3">Manual Transmission gives you full control over gear shifts, ideal for performance driving.</p>
+                    </div>
+                    <div class="carousel-img-card3">
+                        <div class="carousel-img-card3-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#3A1C00"><path d="M160-120v-640q0-33 23.5-56.5T240-840h240q33 0 56.5 23.5T560-760v280h40q33 0 56.5 23.5T680-400v180q0 17 11.5 28.5T720-180q17 0 28.5-11.5T760-220v-288q-9 5-19 6.5t-21 1.5q-42 0-71-29t-29-71q0-32 17.5-57.5T684-694l-84-84 42-42 148 144q15 15 22.5 35t7.5 41v380q0 42-29 71t-71 29q-42 0-71-29t-29-71v-200h-60v300H160Zm80-440h240v-200H240v200Zm480 0q17 0 28.5-11.5T760-600q0-17-11.5-28.5T720-640q-17 0-28.5 11.5T680-600q0 17 11.5 28.5T720-560ZM240-200h240v-280H240v280Zm240 0H240h240Z"/></svg>
+                            <h2 class="carousel-img-card3-header-h3">Energy Mode<br> <small class="carousel-img-card1-header-h2-small">Power </small>Petrol</h2>
+                        </div>
+                        <p class="carousel-img-card3-p3">Petrol engines deliver smooth, quiet performance with quick acceleration.</p>
+                    </div>
+                    <div class="carousel-img-card3">
+                        <div class="carousel-img-card3-header">
+                            <h2 class="carousel-img-card3-header-h3">Seating Capacity<br> <small class="carousel-img-card1-header-h2-small">comfort </small>5Adults</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#3A1C00"><path d="M480-440q-66 0-113-47t-47-113v-140q0-25 17.5-42.5T380-800q15 0 28.5 7t21.5 20q8-13 21.5-20t28.5-7q15 0 28.5 7t21.5 20q8-13 21.5-20t28.5-7q25 0 42.5 17.5T640-740v140q0 66-47 113t-113 47Zm0-80q33 0 56.5-23.5T560-600v-100H400v100q0 33 23.5 56.5T480-520ZM160-120v-112q0-34 17.5-62.5T224-338q62-31 126-46.5T480-400q66 0 130 15.5T736-338q29 15 46.5 43.5T800-232v112H160Zm80-80h480v-32q0-11-5.5-20T700-266q-54-27-109-40.5T480-320q-56 0-111 13.5T260-266q-9 5-14.5 14t-5.5 20v32Zm240 0Zm0-500Z"/></svg>
+                        </div>
+                        <p class="carousel-img-card3-p3">Comfortably seats up to 5 passengers, perfect for families or small group.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <h1 class="carousel4-h2">SKODA</h1>
+                <img src="Images/image 3 1.png" class="carousel-img">
+                <div class="carousel-img-cards">
+                    <div class="carousel-img-card4">
+                        <div class="carousel-img-card4-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#878F3F"><path d="M160-120q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-254q-35-12-57.5-43T40-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T200-607v87h240v-87q-35-12-57.5-43T360-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T520-607v87h200q17 0 28.5-11.5T760-560v-47q-35-12-57.5-43T680-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T840-607v47q0 50-35 85t-85 35H520v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-87H200v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35Zm0-80q17 0 28.5-11.5T200-240q0-17-11.5-28.5T160-280q-17 0-28.5 11.5T120-240q0 17 11.5 28.5T160-200Zm0-480q17 0 28.5-11.5T200-720q0-17-11.5-28.5T160-760q-17 0-28.5 11.5T120-720q0 17 11.5 28.5T160-680Zm320 480q17 0 28.5-11.5T520-240q0-17-11.5-28.5T480-280q-17 0-28.5 11.5T440-240q0 17 11.5 28.5T480-200Zm0-480q17 0 28.5-11.5T520-720q0-17-11.5-28.5T480-760q-17 0-28.5 11.5T440-720q0 17 11.5 28.5T480-680Zm320 0q17 0 28.5-11.5T840-720q0-17-11.5-28.5T800-760q-17 0-28.5 11.5T760-720q0 17 11.5 28.5T800-680ZM160-240Zm0-480Zm320 480Zm0-480Zm320 0Z"/></svg>
+                            <h2 class="carousel-img-card4-header-h4">Transmission<br> <small class="carousel-img-card1-header-h2-small">Gear Box </small>Manual</h2>
+                        </div>
+                        <p class="carousel-img-card4-p4">Manual Transmission gives you full control over gear shifts, ideal for performance driving.</p>
+                    </div>
+                    <div class="carousel-img-card4">
+                        <div class="carousel-img-card4-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#878F3F"><path d="M160-120v-640q0-33 23.5-56.5T240-840h240q33 0 56.5 23.5T560-760v280h40q33 0 56.5 23.5T680-400v180q0 17 11.5 28.5T720-180q17 0 28.5-11.5T760-220v-288q-9 5-19 6.5t-21 1.5q-42 0-71-29t-29-71q0-32 17.5-57.5T684-694l-84-84 42-42 148 144q15 15 22.5 35t7.5 41v380q0 42-29 71t-71 29q-42 0-71-29t-29-71v-200h-60v300H160Zm80-440h240v-200H240v200Zm480 0q17 0 28.5-11.5T760-600q0-17-11.5-28.5T720-640q-17 0-28.5 11.5T680-600q0 17 11.5 28.5T720-560ZM240-200h240v-280H240v280Zm240 0H240h240Z"/></svg>
+                            <h2 class="carousel-img-card4-header-h4">Energy Mode<br> <small class="carousel-img-card1-header-h2-small">Power </small>Petrol</h2>
+                        </div>
+                        <p class="carousel-img-card4-p4">Petrol engines deliver smooth, quiet performance with quick acceleration.</p>
+                    </div>
+                    <div class="carousel-img-card4">
+                        <div class="carousel-img-card4-header">
+                            <h2 class="carousel-img-card4-header-h4">Seating Capacity<br> <small class="carousel-img-card1-header-h2-small">comfort </small>5Adults</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#878F3F"><path d="M480-440q-66 0-113-47t-47-113v-140q0-25 17.5-42.5T380-800q15 0 28.5 7t21.5 20q8-13 21.5-20t28.5-7q15 0 28.5 7t21.5 20q8-13 21.5-20t28.5-7q25 0 42.5 17.5T640-740v140q0 66-47 113t-113 47Zm0-80q33 0 56.5-23.5T560-600v-100H400v100q0 33 23.5 56.5T480-520ZM160-120v-112q0-34 17.5-62.5T224-338q62-31 126-46.5T480-400q66 0 130 15.5T736-338q29 15 46.5 43.5T800-232v112H160Zm80-80h480v-32q0-11-5.5-20T700-266q-54-27-109-40.5T480-320q-56 0-111 13.5T260-266q-9 5-14.5 14t-5.5 20v32Zm240 0Zm0-500Z"/></svg>
+                        </div>
+                        <p class="carousel-img-card4-p4">Comfortably seats up to 5 passengers, perfect for families or small group.</p>
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-item">
+                <h1 class="carousel5-h2">MARUTI</h1>
+                <img src="Images/00998e3139c93e78c8c470fe056ac12fa28e1adb.png" class="carousel-img">
+                <div class="carousel-img-cards">
+                    <div class="carousel-img-card5">
+                        <div class="carousel-img-card5-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#0450B7"><path d="M160-120q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-254q-35-12-57.5-43T40-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T200-607v87h240v-87q-35-12-57.5-43T360-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T520-607v87h200q17 0 28.5-11.5T760-560v-47q-35-12-57.5-43T680-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T840-607v47q0 50-35 85t-85 35H520v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-87H200v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35Zm0-80q17 0 28.5-11.5T200-240q0-17-11.5-28.5T160-280q-17 0-28.5 11.5T120-240q0 17 11.5 28.5T160-200Zm0-480q17 0 28.5-11.5T200-720q0-17-11.5-28.5T160-760q-17 0-28.5 11.5T120-720q0 17 11.5 28.5T160-680Zm320 480q17 0 28.5-11.5T520-240q0-17-11.5-28.5T480-280q-17 0-28.5 11.5T440-240q0 17 11.5 28.5T480-200Zm0-480q17 0 28.5-11.5T520-720q0-17-11.5-28.5T480-760q-17 0-28.5 11.5T440-720q0 17 11.5 28.5T480-680Zm320 0q17 0 28.5-11.5T840-720q0-17-11.5-28.5T800-760q-17 0-28.5 11.5T760-720q0 17 11.5 28.5T800-680ZM160-240Zm0-480Zm320 480Zm0-480Zm320 0Z"/></svg>
+                            <h2 class="carousel-img-card5-header-h5">Transmission<br> <small class="carousel-img-card1-header-h2-small">Gear Box </small>Manual</h2>
+                        </div>
+                        <p class="carousel-img-card5-p5">Manual Transmission gives you full control over gear shifts, ideal for performance driving.</p>
+                    </div>
+                    <div class="carousel-img-card5">
+                        <div class="carousel-img-card5-header">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#0450B7"><path d="M160-120v-640q0-33 23.5-56.5T240-840h240q33 0 56.5 23.5T560-760v280h40q33 0 56.5 23.5T680-400v180q0 17 11.5 28.5T720-180q17 0 28.5-11.5T760-220v-288q-9 5-19 6.5t-21 1.5q-42 0-71-29t-29-71q0-32 17.5-57.5T684-694l-84-84 42-42 148 144q15 15 22.5 35t7.5 41v380q0 42-29 71t-71 29q-42 0-71-29t-29-71v-200h-60v300H160Zm80-440h240v-200H240v200Zm480 0q17 0 28.5-11.5T760-600q0-17-11.5-28.5T720-640q-17 0-28.5 11.5T680-600q0 17 11.5 28.5T720-560ZM240-200h240v-280H240v280Zm240 0H240h240Z"/></svg>
+                            <h2 class="carousel-img-card5-header-h5">Energy Mode<br> <small class="carousel-img-card1-header-h2-small">Power </small>Petrol</h2>
+                        </div>
+                        <p class="carousel-img-card5-p5">Petrol engines deliver smooth, quiet performance with quick acceleration.</p>
+                    </div>
+                    <div class="carousel-img-card5">
+                        <div class="carousel-img-card5-header">
+                            <h2 class="carousel-img-card5-header-h5">Seating Capacity<br> <small class="carousel-img-card1-header-h2-small">comfort </small>5Adults</h2>
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#0450B7"><path d="M480-440q-66 0-113-47t-47-113v-140q0-25 17.5-42.5T380-800q15 0 28.5 7t21.5 20q8-13 21.5-20t28.5-7q15 0 28.5 7t21.5 20q8-13 21.5-20t28.5-7q25 0 42.5 17.5T640-740v140q0 66-47 113t-113 47Zm0-80q33 0 56.5-23.5T560-600v-100H400v100q0 33 23.5 56.5T480-520ZM160-120v-112q0-34 17.5-62.5T224-338q62-31 126-46.5T480-400q66 0 130 15.5T736-338q29 15 46.5 43.5T800-232v112H160Zm80-80h480v-32q0-11-5.5-20T700-266q-54-27-109-40.5T480-320q-56 0-111 13.5T260-266q-9 5-14.5 14t-5.5 20v32Zm240 0Zm0-500Z"/></svg>
+                        </div>
+                        <p class="carousel-img-card5-p5">Comfortably seats up to 5 passengers, perfect for families or small group.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#home-carousel" data-bs-slide="prev">
+            <span class="visually">Previous</span>
+            <hr>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#home-carousel" data-bs-slide="next">
+            <span class="visually">Next</span>
+            <hr>
+        </button>
+    </div>
+    <div class="location-date-search">
+        <div class="location-date">
+            <div class="location-date-card1">
+                <h2 class="location-date-card1-h2">Departure</h2>
+                <div class="place">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#7B7676"><path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 294q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z"/></svg>
+                    <p class="place-p">Coimbatore, Tirupur</p>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#7B7676"><path d="m480-340 180-180-57-56-123 123-123-123-57 56 180 180Zm0 260q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"/></svg>
+                </div>
+            </div>
+            <div class="location-date-card1">
+                <h2 class="location-date-card1-h2">Return Location</h2>
+                <div class="place">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#7B7676"><path d="M480-480q33 0 56.5-23.5T560-560q0-33-23.5-56.5T480-640q-33 0-56.5 23.5T400-560q0 33 23.5 56.5T480-480Zm0 294q122-112 181-203.5T720-552q0-109-69.5-178.5T480-800q-101 0-170.5 69.5T240-552q0 71 59 162.5T480-186Zm0 106Q319-217 239.5-334.5T160-552q0-150 96.5-239T480-880q127 0 223.5 89T800-552q0 100-79.5 217.5T480-80Zm0-480Z"/></svg>
+                    <p class="place-p">Coimbatore, Tirupur</p>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#7B7676"><path d="m480-340 180-180-57-56-123 123-123-123-57 56 180 180Zm0 260q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"/></svg>
+                </div>
+            </div>
+            <div class="location-date-card1">
+                <h2 class="location-date-card1-h2">Pickup Date Time</h2>
+                <div class="place">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#7B7676"><path d="M200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Z"/></svg>
+                    <p class="place-p"> 01,May,2025|12:00PM </p>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#7B7676"><path d="m480-340 180-180-57-56-123 123-123-123-57 56 180 180Zm0 260q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"/></svg>
+                </div>
+            </div>
+            <div class="location-date-card1">
+                <h2 class="location-date-card1-h2">Return Date Time</h2>
+                <div class="place">
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#7B7676"><path d="M200-80q-33 0-56.5-23.5T120-160v-560q0-33 23.5-56.5T200-800h40v-80h80v80h320v-80h80v80h40q33 0 56.5 23.5T840-720v560q0 33-23.5 56.5T760-80H200Zm0-80h560v-400H200v400Zm0-480h560v-80H200v80Zm0 0v-80 80Z"/></svg>
+                    <p class="place-p"> 01,May,2025|11:00PM </p>
+                    <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#7B7676"><path d="m480-340 180-180-57-56-123 123-123-123-57 56 180 180Zm0 260q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"/></svg>
+                </div>
+            </div>
+        </div>
+        <div class="location-search">
+            <a href="saloon.html" class="location-search-a">Search</a>
+        </div>
+    </div>
+    <div class="explore">
+        <h2 class="explore-h2">Explore Trusted Car Brands</h2>
+        <p class="explore-p">Rides you know, Brands you trust.</p>
+        <div class="explore-cards">
+            <a href="saloon.html" class="explore-a">
+                <div class="explore-card1">
+                    <img src="Images/bf9677b129588a4f81e6bb750b818635b17439c1.png" class="explore-card1-img">
+                    <img src="Images/audi.png" class="explore-logo-img">
+                </div>
+            </a>
+            <a href="pickup.html" class="explore-a">
+                <div class="explore-card1">
+                    <img src="Images/3886a53ec8a463ac7a031d031a06249983fb7652.png" class="explore-card1-img">
+                    <img src="Images/jeep.png" class="explore-logo-img">
+                </div>
+            </a>
+            <a href="off roaad.html" class="explore-a">
+                <div class="explore-card1">
+                    <img src="Images/image 30.png" class="explore-card1-img">
+                    <img src="Images/logo1.png" class="explore-logo-img">
+                </div>  
+            </a>
+            <a href="van.html" class="explore-a">
+                <div class="explore-card1">
+                    <img src="Images/b27f79d50635bf4e2b3ca02f49029b5a29d6da85.png" class="explore-card1-img">
+                    <img src="Images/hund.png" class="explore-logo-img">
+                </div>
+            </a>
+            <a href="spot.html" class="explore-a">
+                <div class="explore-card1">
+                    <img src="Images/image 30.png" class="explore-card1-img">
+                    <img src="Images/rover.png" class="explore-logo-img">
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="drive">
+        <h2 class="explore-h2">Drive the Way You Want</h2>
+        <p class="explore-p">Your ride, your style.</p>
+        <div class="drive-cards">
+            <a href="saloon.html" class="drive-a">
+                <div class="drive-card1">
+                    <img src="Images/image 30.png" class="drive-card1-img">
+                    <p class="drive-p">Saloon</p>
+                </div>
+            </a>
+            <a href="pickup.html" class="drive-a">
+                <div class="drive-card1">
+                    <img src="Images/image 31.png" class="drive-card1-img">
+                    <p class="drive-p">Sun</p>
+                </div>
+            </a>
+            <a href="van.html" class="drive-a">
+                <div class="drive-card1">
+                    <img src="Images/image 35.png" class="drive-card1-img">
+                    <p class="drive-p">Van</p>
+                </div>
+            </a>
+            <a href="pickup.html" class="drive-a">
+                <div class="drive-card1">
+                    <img src="Images/55919449b92c7438c49d22cb0e0e3ba28d967696.jpg" class="drive-card1-img">
+                    <p class="drive-p">Pickup</p>
+                </div>
+            </a>
+            <a href="spot.html" class="drive-a">
+                <div class="drive-card1">
+                    <img src="Images/d12fbc4d38c647d3f967ffc4eb88d0792190ba74.png" class="drive-card1-img">
+                    <p class="drive-p">Spots</p>
+                </div>
+            </a>
+            <a href="off roaad.html" class="drive-a">
+                <div class="drive-card1">
+                    <img src="Images/image 36.png" class="drive-card1-img">
+                    <p class="drive-p">Off Road</p>
+                </div>
+            </a>
+            <a href="off roaad.html" class="drive-a">
+                <div class="drive-card1">
+                    <img src="Images/image39.png" class="drive-card1-img">
+                    <p class="drive-p">Hatchback</p>
+                </div>
+            </a>
+            <a href="spot.html" class="drive-a">
+                <div class="drive-card1">
+                    <img src="Images/image 37.png" class="drive-card1-img">
+                    <p class="drive-p">Roaster</p>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="popular">
+        <h2 class="explore-h2">Most Popular Rides</h2>
+        <p class="explore-p">Top cars, top experiences.</p>
+        <div class="popular-cards">
+            <a href="saloon.html" class="popular-cards-a">
+                <div class="popular-card1">
+                    <img src="Images/image 27.png" class="popular-card1-img">
+                    <p class="popular-card1-name">Toyota Fortuner 2023</p>
+                    <p class="popular-card1-rate">1,800<span class="popular-card1-rate-span">/day</span></p>
+                    <div class="popular-card1-des">
+                        <div class="popular-card1-des1">
+                            <svg class="time-logo" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M582-298 440-440v-200h80v167l118 118-56 57ZM440-720v-80h80v80h-80Zm280 280v-80h80v80h-80ZM440-160v-80h80v80h-80ZM160-440v-80h80v80h-80ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"/></svg>
+                            <p class="popular-card1-des1-p">4,000</p>
+                        </div>
+                        <div class="popular-card1-des1">
+                            <svg class="time-logo" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M160-120q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-254q-35-12-57.5-43T40-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T200-607v87h240v-87q-35-12-57.5-43T360-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T520-607v87h200q17 0 28.5-11.5T760-560v-47q-35-12-57.5-43T680-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T840-607v47q0 50-35 85t-85 35H520v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-87H200v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35Zm0-80q17 0 28.5-11.5T200-240q0-17-11.5-28.5T160-280q-17 0-28.5 11.5T120-240q0 17 11.5 28.5T160-200Zm0-480q17 0 28.5-11.5T200-720q0-17-11.5-28.5T160-760q-17 0-28.5 11.5T120-720q0 17 11.5 28.5T160-680Zm320 480q17 0 28.5-11.5T520-240q0-17-11.5-28.5T480-280q-17 0-28.5 11.5T440-240q0 17 11.5 28.5T480-200Zm0-480q17 0 28.5-11.5T520-720q0-17-11.5-28.5T480-760q-17 0-28.5 11.5T440-720q0 17 11.5 28.5T480-680Zm320 0q17 0 28.5-11.5T840-720q0-17-11.5-28.5T800-760q-17 0-28.5 11.5T760-720q0 17 11.5 28.5T800-680ZM160-240Zm0-480Zm320 480Zm0-480Zm320 0Z"/></svg>
+                            <p class="popular-card1-des1-p">Manual</p>
+                        </div>
+                        <div class="popular-card1-des1">
+                            <svg class="time-logo" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M40-160v-112q0-34 17.5-62.5T104-378q62-31 126-46.5T360-440q66 0 130 15.5T616-378q29 15 46.5 43.5T680-272v112H40Zm720 0v-120q0-44-24.5-84.5T666-434q51 6 96 20.5t84 35.5q36 20 55 44.5t19 53.5v120H760ZM360-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47Zm400-160q0 66-47 113t-113 47q-11 0-28-2.5t-28-5.5q27-32 41.5-71t14.5-81q0-42-14.5-81T544-792q14-5 28-6.5t28-1.5q66 0 113 47t47 113ZM120-240h480v-32q0-11-5.5-20T580-306q-54-27-109-40.5T360-360q-56 0-111 13.5T140-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T440-640q0-33-23.5-56.5T360-720q-33 0-56.5 23.5T280-640q0 33 23.5 56.5T360-560Zm0 320Zm0-400Z"/></svg>
+                            <p class="popular-card1-des1-p">7 Person</p>
+                        </div>
+                        <div class="popular-card1-des1">
+                            <svg class="time-logo" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M160-120v-640q0-33 23.5-56.5T240-840h240q33 0 56.5 23.5T560-760v280h40q33 0 56.5 23.5T680-400v180q0 17 11.5 28.5T720-180q17 0 28.5-11.5T760-220v-288q-9 5-19 6.5t-21 1.5q-42 0-71-29t-29-71q0-32 17.5-57.5T684-694l-84-84 42-42 148 144q15 15 22.5 35t7.5 41v380q0 42-29 71t-71 29q-42 0-71-29t-29-71v-200h-60v300H160Zm80-440h240v-200H240v200Zm480 0q17 0 28.5-11.5T760-600q0-17-11.5-28.5T720-640q-17 0-28.5 11.5T680-600q0 17 11.5 28.5T720-560ZM240-200h240v-280H240v280Zm240 0H240h240Z"/></svg>
+                            <p class="popular-card1-des1-p">Electric</p>
+                        </div>
+                    </div>
+                    <div class="rating-rent">
+                         <div class="rating">
+                            <img src="Images/star.png" class="star-img">
+                            <p class="star-p">4.7</p>
+                        </div>
+                        <div class="rent">
+                            <p class="rent-p">Rent Now</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="off roaad.html" class="popular-cards-a">
+                <div class="popular-card1">
+                    <img src="Images/image 28.png" class="popular-card1-img">
+                    <p class="popular-card1-name">Nissan Maxima Platinum 2024</p>
+                    <p class="popular-card1-rate">2,300<span class="popular-card1-rate-span">/day</span></p>
+                    <div class="popular-card1-des">
+                        <div class="popular-card1-des1">
+                            <svg class="time-logo" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M582-298 440-440v-200h80v167l118 118-56 57ZM440-720v-80h80v80h-80Zm280 280v-80h80v80h-80ZM440-160v-80h80v80h-80ZM160-440v-80h80v80h-80ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"/></svg>
+                            <p class="popular-card1-des1-p">6,000</p>
+                        </div>
+                        <div class="popular-card1-des1">
+                            <svg class="time-logo" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M160-120q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-254q-35-12-57.5-43T40-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T200-607v87h240v-87q-35-12-57.5-43T360-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T520-607v87h200q17 0 28.5-11.5T760-560v-47q-35-12-57.5-43T680-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T840-607v47q0 50-35 85t-85 35H520v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-87H200v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35Zm0-80q17 0 28.5-11.5T200-240q0-17-11.5-28.5T160-280q-17 0-28.5 11.5T120-240q0 17 11.5 28.5T160-200Zm0-480q17 0 28.5-11.5T200-720q0-17-11.5-28.5T160-760q-17 0-28.5 11.5T120-720q0 17 11.5 28.5T160-680Zm320 480q17 0 28.5-11.5T520-240q0-17-11.5-28.5T480-280q-17 0-28.5 11.5T440-240q0 17 11.5 28.5T480-200Zm0-480q17 0 28.5-11.5T520-720q0-17-11.5-28.5T480-760q-17 0-28.5 11.5T440-720q0 17 11.5 28.5T480-680Zm320 0q17 0 28.5-11.5T840-720q0-17-11.5-28.5T800-760q-17 0-28.5 11.5T760-720q0 17 11.5 28.5T800-680ZM160-240Zm0-480Zm320 480Zm0-480Zm320 0Z"/></svg>
+                            <p class="popular-card1-des1-p">Auto</p>
+                        </div>
+                        <div class="popular-card1-des1">
+                            <svg class="time-logo" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M40-160v-112q0-34 17.5-62.5T104-378q62-31 126-46.5T360-440q66 0 130 15.5T616-378q29 15 46.5 43.5T680-272v112H40Zm720 0v-120q0-44-24.5-84.5T666-434q51 6 96 20.5t84 35.5q36 20 55 44.5t19 53.5v120H760ZM360-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47Zm400-160q0 66-47 113t-113 47q-11 0-28-2.5t-28-5.5q27-32 41.5-71t14.5-81q0-42-14.5-81T544-792q14-5 28-6.5t28-1.5q66 0 113 47t47 113ZM120-240h480v-32q0-11-5.5-20T580-306q-54-27-109-40.5T360-360q-56 0-111 13.5T140-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T440-640q0-33-23.5-56.5T360-720q-33 0-56.5 23.5T280-640q0 33 23.5 56.5T360-560Zm0 320Zm0-400Z"/></svg>
+                            <p class="popular-card1-des1-p">4 Person</p>
+                        </div>
+                        <div class="popular-card1-des1">
+                            <svg class="time-logo" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M160-120v-640q0-33 23.5-56.5T240-840h240q33 0 56.5 23.5T560-760v280h40q33 0 56.5 23.5T680-400v180q0 17 11.5 28.5T720-180q17 0 28.5-11.5T760-220v-288q-9 5-19 6.5t-21 1.5q-42 0-71-29t-29-71q0-32 17.5-57.5T684-694l-84-84 42-42 148 144q15 15 22.5 35t7.5 41v380q0 42-29 71t-71 29q-42 0-71-29t-29-71v-200h-60v300H160Zm80-440h240v-200H240v200Zm480 0q17 0 28.5-11.5T760-600q0-17-11.5-28.5T720-640q-17 0-28.5 11.5T680-600q0 17 11.5 28.5T720-560ZM240-200h240v-280H240v280Zm240 0H240h240Z"/></svg>
+                            <p class="popular-card1-des1-p">Electric</p>
+                        </div>
+                    </div>
+                    <div class="rating-rent">
+                         <div class="rating">
+                            <img src="Images/star.png" class="star-img">
+                            <p class="star-p">4.9</p>
+                        </div>
+                        <div class="rent">
+                            <p class="rent-p">Rent Now</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+            <a href="spot.html" class="popular-cards-a">
+                <div class="popular-card1">
+                    <img src="Images/image 29.png" class="popular-card1-img">
+                    <p class="popular-card1-name">Skoda Kodiaq Platinum 2025</p>
+                    <p class="popular-card1-rate">1,800<span class="popular-card1-rate-span">/day</span></p>
+                    <div class="popular-card1-des">
+                        <div class="popular-card1-des1">
+                            <svg class="time-logo" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M582-298 440-440v-200h80v167l118 118-56 57ZM440-720v-80h80v80h-80Zm280 280v-80h80v80h-80ZM440-160v-80h80v80h-80ZM160-440v-80h80v80h-80ZM480-80q-83 0-156-31.5T197-197q-54-54-85.5-127T80-480q0-83 31.5-156T197-763q54-54 127-85.5T480-880q83 0 156 31.5T763-763q54 54 85.5 127T880-480q0 83-31.5 156T763-197q-54 54-127 85.5T480-80Zm0-80q134 0 227-93t93-227q0-134-93-227t-227-93q-134 0-227 93t-93 227q0 134 93 227t227 93Zm0-320Z"/></svg>
+                            <p class="popular-card1-des1-p">5,000</p>
+                        </div>
+                        <div class="popular-card1-des1">
+                            <svg class="time-logo" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M160-120q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-254q-35-12-57.5-43T40-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T200-607v87h240v-87q-35-12-57.5-43T360-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T520-607v87h200q17 0 28.5-11.5T760-560v-47q-35-12-57.5-43T680-720q0-50 35-85t85-35q50 0 85 35t35 85q0 39-22.5 70T840-607v47q0 50-35 85t-85 35H520v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35q-50 0-85-35t-35-85q0-39 22.5-70t57.5-43v-87H200v87q35 12 57.5 43t22.5 70q0 50-35 85t-85 35Zm0-80q17 0 28.5-11.5T200-240q0-17-11.5-28.5T160-280q-17 0-28.5 11.5T120-240q0 17 11.5 28.5T160-200Zm0-480q17 0 28.5-11.5T200-720q0-17-11.5-28.5T160-760q-17 0-28.5 11.5T120-720q0 17 11.5 28.5T160-680Zm320 480q17 0 28.5-11.5T520-240q0-17-11.5-28.5T480-280q-17 0-28.5 11.5T440-240q0 17 11.5 28.5T480-200Zm0-480q17 0 28.5-11.5T520-720q0-17-11.5-28.5T480-760q-17 0-28.5 11.5T440-720q0 17 11.5 28.5T480-680Zm320 0q17 0 28.5-11.5T840-720q0-17-11.5-28.5T800-760q-17 0-28.5 11.5T760-720q0 17 11.5 28.5T800-680ZM160-240Zm0-480Zm320 480Zm0-480Zm320 0Z"/></svg>
+                            <p class="popular-card1-des1-p">Auto</p>
+                        </div>
+                        <div class="popular-card1-des1">
+                            <svg class="time-logo" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M40-160v-112q0-34 17.5-62.5T104-378q62-31 126-46.5T360-440q66 0 130 15.5T616-378q29 15 46.5 43.5T680-272v112H40Zm720 0v-120q0-44-24.5-84.5T666-434q51 6 96 20.5t84 35.5q36 20 55 44.5t19 53.5v120H760ZM360-480q-66 0-113-47t-47-113q0-66 47-113t113-47q66 0 113 47t47 113q0 66-47 113t-113 47Zm400-160q0 66-47 113t-113 47q-11 0-28-2.5t-28-5.5q27-32 41.5-71t14.5-81q0-42-14.5-81T544-792q14-5 28-6.5t28-1.5q66 0 113 47t47 113ZM120-240h480v-32q0-11-5.5-20T580-306q-54-27-109-40.5T360-360q-56 0-111 13.5T140-306q-9 5-14.5 14t-5.5 20v32Zm240-320q33 0 56.5-23.5T440-640q0-33-23.5-56.5T360-720q-33 0-56.5 23.5T280-640q0 33 23.5 56.5T360-560Zm0 320Zm0-400Z"/></svg>
+                            <p class="popular-card1-des1-p">4 Person</p>
+                        </div>
+                        <div class="popular-card1-des1">
+                            <svg class="time-logo" xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M160-120v-640q0-33 23.5-56.5T240-840h240q33 0 56.5 23.5T560-760v280h40q33 0 56.5 23.5T680-400v180q0 17 11.5 28.5T720-180q17 0 28.5-11.5T760-220v-288q-9 5-19 6.5t-21 1.5q-42 0-71-29t-29-71q0-32 17.5-57.5T684-694l-84-84 42-42 148 144q15 15 22.5 35t7.5 41v380q0 42-29 71t-71 29q-42 0-71-29t-29-71v-200h-60v300H160Zm80-440h240v-200H240v200Zm480 0q17 0 28.5-11.5T760-600q0-17-11.5-28.5T720-640q-17 0-28.5 11.5T680-600q0 17 11.5 28.5T720-560ZM240-200h240v-280H240v280Zm240 0H240h240Z"/></svg>
+                            <p class="popular-card1-des1-p">Electric</p>
+                        </div>
+                    </div>
+                    <div class="rating-rent">
+                         <div class="rating">
+                            <img src="Images/star.png" class="star-img">
+                            <p class="star-p">5.0</p>
+                        </div>
+                        <div class="rent">
+                            <p class="rent-p">Rent Now</p>
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+    </div>
+    <div class="popular-ready">
+        <h2 class="explore-h2">Popular Cars, Ready to Drive  </h2>
+        <p class="explore-p">These cars are in demand  don’t wait, book today!</p>
+        <div class="popular-ready-para1">
+            <div class="popular-ready-para1-des">
+                <h2 class="popular-ready-para1-des-name">Audi Q7</h2>
+                <p class="popular-ready-para1-des-quote">Command Attention, Drive Prestige.</p>
+                <p class="popular-ready-para1-des-p">The Audi Q7 is where power meets elegance. With bold design, advanced technology, and the confidence of quattro all-wheel drive, it offers a driving experience that’s both luxurious and thrilling. Spacious, sophisticated, and unmistakably Audi—this is the SUV that redefines what it means to arrive.</p>
+                <a href="pickup.html" class="popular-ready-para1-des-a">
+                    <p class="popular-ready-para1-des-btn">Explore</p>
+                </a>
+            </div>
+            <img src="Images/Frame 427319046.png" class="popular-ready-para1-des-img1">
+            <div class="popular-ready-para1-des-imgs">
+                <img src="Images/Frame 427319072.png" class="popular-ready-para1-des-imgs-1">
+                <img src="Images/Frame 427319048.png" class="popular-ready-para1-des-imgs-2">
+            </div>
+        </div>
+        <div class="popular-ready-para1">
+            <img src="Images/Frame 427319065.png" class="popular-ready-para1-des-img1">
+            <div class="popular-ready-para1-des-imgs">
+                <img src="Images/Frame 427319068.png" class="popular-ready-para1-des-imgs-1">
+                <img src="Images/Frame 427319067.png" class="popular-ready-para1-des-imgs-2">
+            </div>
+            <div class="popular-ready-para1-des">
+                <h2 class="popular-ready-para1-des-name">BMW M2</h2>
+                <p class="popular-ready-para1-des-quote">Pure Power, Perfect Control.</p>
+                <p class="popular-ready-para1-des-p">The new BMW M2 is a compact powerhouse built for purists. With a turbocharged inline-6 engine, rear-wheel drive, and aggressive M styling, it delivers raw performance and precise handling in every turn. From the track to the street, the M2 is engineered for those who crave the ultimate driving thrill—without compromise.</p>
+                <a href="van.html" class="popular-ready-para1-des-a">
+                    <p class="popular-ready-para1-des-btn">Explore</p>
+                </a>
+            </div>
+        </div>
+        <div class="popular-ready-para1">
+            <div class="popular-ready-para1-des">
+                <h2 class="popular-ready-para1-des-name">MINI Cooper</h2>
+                <p class="popular-ready-para1-des-quote">Iconic Style, Electrifying Spirit.</p>
+                <p class="popular-ready-para1-des-p">The 2025 MINI Cooper blends classic charm with cutting-edge innovation. With its unmistakable design, agile handling, and advanced digital cockpit, it’s more than a car—it’s an attitude. Whether you're zipping through city streets or hitting the open road, the new MINI delivers big fun in a compact package.</p>
+                <a href="pickup.html" class="popular-ready-para1-des-a">
+                    <p class="popular-ready-para1-des-btn">Explore</p>
+                </a>
+            </div>
+            <img src="Images/Frame 427319073.png" class="popular-ready-para1-des-img1">
+            <div class="popular-ready-para1-des-imgs">
+                <img src="Images/Frame 427319071.png" class="popular-ready-para1-des-imgs-1">
+                <img src="Images/Frame 427319070.png" class="popular-ready-para1-des-imgs-2">
+            </div>
+        </div>
+    </div>
+    <div class="brand">
+        <img src="Images/l1.png" class="brand-img">
+        <img src="Images/l2.png" class="brand-img">
+        <img src="Images/l3.png" class="brand-img">
+        <img src="Images/l4.png" class="brand-img">
+        <img src="Images/l5.png" class="brand-img">
+        <img src="Images/l6.png" class="brand-img">
+        <img src="Images/l7.png" class="brand-img">
+        <img src="Images/l8.png" class="brand-img">
+        <img src="Images/l9.png" class="brand-img">
+    </div>
+    <div class="review">
+        <h2 class="explore-h2">What Our Customers Say</h2>
+        <p class="explore-p">Trusted by Drivers Everywhere.</p>
+        <div class="review-cards">
+            <div class="review-card1">
+                <div class="review-text">
+                    <p class="review-text-p">
+                        I rented a BMW for a weekend road trip, and the whole process was seamless. 
+                        The car was in perfect condition, and I’ll definitely rent again.
+                    </p>
+                    <div class="review-author">
+                        Ravena 
+                        <span class="stars">★ ★ ★ ★ ☆</span>
+                    </div>
+                </div>
+                <div class="review-img">
+                    <img src="Images/775993c8a5525f257d4a4492086b1456e631e213.png" alt="Ravena" class="review-author-img">
+                </div>
+            </div>
+            <div class="review-card1">
+                <div class="review-text">
+                    <p class="review-text-p">
+                        The MINI Cooper I rented was the perfect city car—fun to drive and easy to park. Great experience from start to finish!
+                    </p>
+                    <div class="review-author">
+                        Agalya 
+                        <span class="stars">★ ★ ★ ★ ☆</span>
+                    </div>
+                </div>
+                <div class="review-img">
+                    <img src="Images/53792b0387ff39a41d4397cfcc1c78f19d8a9f76.jpg" alt="Ravena" class="review-author-img">
+                </div>
+            </div>
+            <div class="review-card1">
+                <div class="review-text">
+                    <p class="review-text-p">
+                        Adorable wholesale  toy shop with high quality independently made bike and toys. Very friendly staff as well. A must stop with little ones when in Bath.
+                    </p>
+                    <div class="review-author">
+                        Muthu Ravi 
+                        <span class="stars">★ ★ ★ ★ ☆</span>
+                    </div>
+                </div>
+                <div class="review-img">
+                    <img src="Images/c04880d4f4657fc897b9f315a40388b51721bc37.jpg" alt="Ravena" class="review-author-img">
+                </div>
+            </div>
+        </div>
+        <img src="Images/dots.png" class="dots-img">
+        <div class="faq">
+            <h2 class="explore-h2">Frequently Asked Questions</h2>
+            <p class="explore-p">Everything You Need to Know Before You Hit the Road</p>
+            <div class="faq-container">
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What do I need to rent a car?</span>
+                        <span class="arrow">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/></svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        You need a valid driver’s license, a government-issued ID, and a credit/debit card for payment. The minimum age is usually 21, depending on the car type. International renters may need extra documentation.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I rent a specific car model?</span>
+                        <span class="arrow">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/></svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, you can choose a specific brand or model when booking, based on availability. We offer a wide range of options, including BMW, Audi, and MINI. Availability may vary, so booking early is recommended.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Is insurance included in the rental price?</span>
+                        <span class="arrow">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/></svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        Basic insurance is included in the rental. Additional coverage options are available for extra protection. Always check the details of your insurance coverage before confirming your booking.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>Can I return the car at a different location?</span>
+                        <span class="arrow">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/></svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        Yes, we offer one-way rentals between select locations. Additional fees may apply, and availability depends on the locations chosen. Check availability when booking your rental.
+                    </div>
+                </div>
+                <div class="faq-item">
+                    <div class="faq-question">
+                        <span>What happens if I need to cancel my reservation?</span>
+                        <span class="arrow">
+                            <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#000000"><path d="M480-344 240-584l56-56 184 184 184-184 56 56-240 240Z"/></svg>
+                        </span>
+                    </div>
+                    <div class="faq-answer">
+                        You can cancel for free up to 24 hours before pickup. Cancellations within 24 hours may incur a fee. You can cancel directly through your account or by contacting customer support.
+                    </div>
+                </div>
+            </div>
+            <script>
+            const faqItems = document.querySelectorAll(".faq-item");
+            faqItems.forEach(item => {
+                item.addEventListener("click", () => {
+                    item.classList.toggle("active");
+                });
+            });
+            </script>
+            </div>
+        </div>
+        <div class="footer">
+            <div class="footer-details">
+                <a href="about.html" class="know-a">
+                    <div class="knowmore">
+                        <p class="footer-p1">KNOW</p>
+                        <p class="know-p">About Us</p>
+                        <p class="know-p">About FlexiCar</p>
+                        <p class="know-p">Bulk Order & Booking Events</p>
+                    </div>
+                </a>
+                <a href="contact.html" class="know-a">
+                    <div class="knowmore">
+                        <p class="footer-p1">TERMS & CONDITIONS</p>
+                        <p class="know-p">FAQ’s</p>
+                        <p class="know-p">Privacy Policy</p>
+                        <p class="know-p">Delivery & Return Policies</p>
+                    </div>
+                </a>
+                <div class="knowmore">
+                    <p class="footer-p1">CONTACT US</p>
+                    <p class="know-p">For Sale: FlexiCar@co.in</p>
+                    <p class="know-p">Call: +91 1234567890</p>
+                    <p class="know-p">For Complaints: 1800 2421 2421</p>
+                    <p class="know-p">Chat Time: Our Team is Available<br>
+                        From Monday to Saturday from<br>
+                        9.00AM to 8.00PM</p>
+                    <p class="know-p">For Complaints: Flexicc.com</p>
+                </div>
+                <div class="knowmore">
+                    <p class="footer-p1">DOWNLOADE APP</p>
+                    <p class="know-p">
+                        <img src="Images/app.png" class="app-img">
+                    </p>
+                    <p class="know-p">
+                        <img src="Images/play.png" class="app-img">
+                    </p>
+                </div>
+                <div class="follow">
+                    <p class="footer-p1">FOLLOW US</p>
+                    <div class="follow-imgs">
+                        <img src="Images/insta.png" class="follow-img">
+                        <img src="Images/fb.png" class="follow-img">
+                        <img src="Images/x.png" class="follow-img">
+                    </div>
+                </div>
+            </div>
+           <p class="copy-rights">
+            Copyright © 2025 All Rights Reserved.
+           </p>
+        </div>
+        <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/js/bootstrap.bundle.min.js" integrity="sha384-ndDqU0Gzau9qJ1lfW4pNLlhNTkCfHzAVBReH9diLvGRem5+R9g2FzA8ZGN954O5Q" crossorigin="anonymous"></script> 
+    </body>
+</html>
